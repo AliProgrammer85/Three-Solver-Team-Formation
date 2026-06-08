@@ -1,0 +1,668 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 3,
+        "Math": 4,
+        "Creativity": 2,
+        "Science": 3
+      }
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 5
+      }
+    },
+    {
+      "id": 4,
+      "name": "Diana",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 5,
+      "name": "Eve",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 6,
+      "name": "Frank",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 5,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 4
+      }
+    },
+    {
+      "id": 7,
+      "name": "Grace",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 4,
+        "Design": 3,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 3
+      }
+    },
+    {
+      "id": 8,
+      "name": "Henry",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 9,
+      "name": "Ivy",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 10,
+      "name": "Jack",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 11,
+      "name": "Kara",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 12,
+      "name": "Leo",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 13,
+      "name": "Mia",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 14,
+      "name": "Noah",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 15,
+      "name": "Olivia",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 16,
+      "name": "Paul",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 17,
+      "name": "Quinn",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 18,
+      "name": "Ryan",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 19,
+      "name": "Sophia",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 20,
+      "name": "Tom",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 21,
+      "name": "Uma",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 22,
+      "name": "Victor",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 23,
+      "name": "Wendy",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 24,
+      "name": "Xavier",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 25,
+      "name": "Yara",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 26,
+      "name": "Zane",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 27,
+      "name": "Ava",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 28,
+      "name": "Ben",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 29,
+      "name": "Clara",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 30,
+      "name": "David",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 31,
+      "name": "Elena",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 32,
+      "name": "Finn",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 33,
+      "name": "Gina",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 34,
+      "name": "Hank",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 35,
+      "name": "Iris",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 36,
+      "name": "Jake",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 37,
+      "name": "Luna",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 38,
+      "name": "Max",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 39,
+      "name": "Nora",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 40,
+      "name": "Owen",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 41,
+      "name": "Piper",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 42,
+      "name": "Quincy",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 43,
+      "name": "Riley",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 44,
+      "name": "Sam",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    },
+    {
+      "id": 45,
+      "name": "Tara",
+      "gender": "F",
+      "background": "Science",
+      "skills": {
+        "Programming": 3,
+        "Design": 2,
+        "Math": 4,
+        "Creativity": 3,
+        "Science": 5
+      }
+    },
+    {
+      "id": 46,
+      "name": "Umar",
+      "gender": "M",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 5,
+        "Design": 2,
+        "Math": 5,
+        "Creativity": 1,
+        "Science": 4
+      }
+    },
+    {
+      "id": 47,
+      "name": "Vera",
+      "gender": "F",
+      "background": "Arts",
+      "skills": {
+        "Programming": 1,
+        "Design": 5,
+        "Math": 1,
+        "Creativity": 5,
+        "Science": 1
+      }
+    },
+    {
+      "id": 48,
+      "name": "Will",
+      "gender": "M",
+      "background": "Science",
+      "skills": {
+        "Programming": 4,
+        "Design": 1,
+        "Math": 5,
+        "Creativity": 2,
+        "Science": 5
+      }
+    },
+    {
+      "id": 49,
+      "name": "Xena",
+      "gender": "F",
+      "background": "Engineering",
+      "skills": {
+        "Programming": 3,
+        "Design": 4,
+        "Math": 3,
+        "Creativity": 4,
+        "Science": 2
+      }
+    },
+    {
+      "id": 50,
+      "name": "Yusuf",
+      "gender": "M",
+      "background": "Arts",
+      "skills": {
+        "Programming": 2,
+        "Design": 4,
+        "Math": 2,
+        "Creativity": 5,
+        "Science": 2
+      }
+    }
+  ],
+  "project_requirements": {
+    "team_size": 5,
+    "min_skills": {
+      "Programming": 10,
+      "Design": 10,
+      "Math": 8,
+      "Creativity": 6,
+      "Science": 8
+    },
+    "min_diversity": {
+      "gender": {"F": 2, "M": 2},
+      "background": ["Engineering", "Arts", "Science"]
+    }
+  }
+}
